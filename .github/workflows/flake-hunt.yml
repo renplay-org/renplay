@@ -8,8 +8,10 @@ on:
         type: number
         default: 10
         required: true
-  schedule:
-    - cron: '17 2 * * *'
+  # The nightly run is paused (2026-12-05): it timed out every night since 2026-11-15. To bring it back, restore
+  # the schedule below and fix the flakes in search-line, static-demo and search-box first.
+  # schedule:
+  #   - cron: '17 2 * * *'
 
 permissions: {}
 
